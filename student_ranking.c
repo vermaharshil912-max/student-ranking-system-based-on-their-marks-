@@ -4,7 +4,7 @@
 struct Student { int roll; char name[30]; float marks; } s[100];
 int n = 0;
 
-void sortByMarks() {                       /* Selection sort (descending) */
+void sortByMarks() {                      
     for (int i = 0; i < n - 1; i++) {
         int m = i;
         for (int j = i + 1; j < n; j++)
@@ -20,7 +20,7 @@ void display() {
         printf("%-4d %-4d %-15s %.2f\n", i + 1, s[i].roll, s[i].name, s[i].marks);
 }
 
-void search() {                            /* Linear search by roll no. */
+void search() {                            
     int r; printf("Enter roll no: "); scanf("%d", &r);
     sortByMarks();
     for (int i = 0; i < n; i++)
